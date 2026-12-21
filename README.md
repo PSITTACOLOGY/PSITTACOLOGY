@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=kmshirorui&label=ㅤㅤgive‎ㅤmeㅤtheㅤspyglass.ㅤㅤ&color=c77c4a)
 
-<p align=center> remaking but just know i'm the biggest social studies and earth science glazer </p>
+<p align=center> remaking but just know i'm a social studies and earth science glazer </p>
 
 
                         < " . . You have to be a little selfish . " > 
