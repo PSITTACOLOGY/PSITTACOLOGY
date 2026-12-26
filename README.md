@@ -3,7 +3,5 @@
 <p align=center> remaking but just know i'm a social studies and earth science glazer </p>
 
 
-                        < " . . You have to be a little selfish . " > 
-<p align=center> <img src="https://file.garden/ZxmyEiQL6hzek0ih/wwhiteborder" width="200"/> </p>
-<p align=center> ㅤ <a href=https://curtainc4ll.atabook.org/>ATABOOK</a> ㅤ <a href=https://psittacology.straw.page/>STRAWPAGE</a> ㅤ <a href=https://pronouns.cc/@wifys>PRONOUNS</a>ㅤ  </p>
+                        < " Well, I can just discard it . " > 
 <p align=center> !!heavy dni boundary breakers!! </p>
